@@ -59,7 +59,10 @@ final class Elementor {
 				$ref = new \ReflectionObject( $elements_manager );
 				if ( $ref->hasProperty( 'categories' ) ) {
 					$prop = $ref->getProperty( 'categories' );
-					$prop->setAccessible( true );
+					if ( PHP_VERSION_ID < 80100 ) {
+						// No effect since PHP 8.1 and deprecated in 8.5; needed before that.
+						$prop->setAccessible( true );
+					}
 					$prop->setValue( $elements_manager, $reordered );
 				}
 			}
