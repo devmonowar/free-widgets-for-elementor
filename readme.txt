@@ -2,9 +2,9 @@
 Contributors: kstmonowar, ksthannan
 Tags: elementor, elementor addons, elementor widgets, page builder, pricing table
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.0.8
+Stable tag: 2.0.9
 Requires Plugins: elementor
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -112,6 +112,9 @@ These are plain, read-only requests for files. No personal data is collected or 
 
 == Changelog ==
 
+= 2.0.9 =
+* Tested with WordPress 7.2 and Elementor 4.4.3. No functional changes.
+
 = 2.0.8 =
 * Fixed: PHP 8.5 deprecation notice in the Elementor editor.
 * Tested with WordPress 7.1.4 and Elementor 4.3.5.
@@ -149,6 +152,9 @@ These are plain, read-only requests for files. No personal data is collected or 
 * Admin dashboard, per-widget manager, settings and system info.
 
 == Upgrade Notice ==
+
+= 2.0.9 =
+Compatibility release for WordPress 7.2. No settings change needed.
 
 = 2.0.8 =
 Removes a PHP 8.5 deprecation notice and confirms compatibility with WordPress 7.1.4 and Elementor 4.3.5. No settings change needed.
